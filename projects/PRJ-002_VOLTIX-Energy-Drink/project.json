@@ -1,0 +1,17 @@
+{
+  "name": "VOLTIX Energy Drink",
+  "duration": 15,
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "voiceover": {
+    "mode": "none",
+    "file": null
+  },
+  "audio": {
+    "mode": "hybrid",
+    "music": false,
+    "sfx": true,
+    "ambience": true,
+    "mix": "assets/sfx/voltix-mix-v001.wav"
+  }
+}

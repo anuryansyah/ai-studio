@@ -1,0 +1,15 @@
+{
+  "name": "The Other Earbud",
+  "preset": "Cinematic-2D",
+  "duration": 30,
+  "fps": 24,
+  "resolution": [1080, 1920],
+  "voiceover": { "mode": "none", "file": null },
+  "audio": {
+    "mode": "hybrid",
+    "music": true,
+    "sfx": true,
+    "ambience": true,
+    "mix": "assets/sfx/earbud-mix-v002.wav"
+  }
+}

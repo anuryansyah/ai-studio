@@ -1,0 +1,10 @@
+{
+  "name": "Studio-Render-Test",
+  "duration": 5,
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "voiceover": {
+    "mode": "none",
+    "file": null
+  }
+}

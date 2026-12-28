@@ -1,0 +1,32 @@
+# Dependensi dan cache build
+node_modules/
+.cache/
+*.tsbuildinfo
+/engine/build/
+/engine/dist/
+/engine/out/
+
+# Hasil produksi. Aset sumber di assets/ tetap masuk Git.
+/projects/*/temp/
+/projects/*/previews/
+/exports/
+
+# Konfigurasi lokal dan kredensial
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Log, editor, dan file sistem operasi
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

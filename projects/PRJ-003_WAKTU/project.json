@@ -1,0 +1,8 @@
+{
+  "name": "WAKTU",
+  "preset": "Cinematic-2D",
+  "duration": 25,
+  "fps": 24,
+  "resolution": [1080, 1920],
+  "voiceover": { "mode": "none", "file": null }
+}
